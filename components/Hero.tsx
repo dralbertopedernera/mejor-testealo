@@ -102,8 +102,8 @@ export default function Hero() {
                         }`}
                 >
                     {[
-                        { number: "1000+", label: "Tests realizados" },
-                        { number: "50+", label: "Talleres dictados" },
+                        { number: "100+", label: "Tests realizados" },
+                        { number: "5+", label: "Talleres dictados" },
                         { number: "100%", label: "Confidencial" },
                     ].map((stat, index) => (
                         <div key={index} className="text-center">
